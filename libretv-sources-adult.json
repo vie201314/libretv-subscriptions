@@ -1,0 +1,24 @@
+{
+  "name": "Kavi 整理 · 成人专区",
+  "version": "1.0.0",
+  "snapshotDate": "2026-12-04",
+  "sources": [
+    {
+      "name": "星夜资源",
+      "url": "https://xyezy.com/api.php/provide/vod",
+      "detail": "https://xyezy.com",
+      "isAdult": true
+    },
+    {
+      "name": "精品资源",
+      "url": "https://www.jingpinx.com/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "大地资源",
+      "url": "http://dadiapi.com/api.php/provide/vod",
+      "isAdult": true
+    }
+  ],
+  "liveSources": []
+}
