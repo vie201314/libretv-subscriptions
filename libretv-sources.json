@@ -2,6 +2,7 @@
   "name": "Kavi 整理 · 影视+直播",
   "version": "1.0.0",
   "snapshotDate": "2026-12-04",
+  "derivedFrom": {"repo": "rss1126/libretv-sources", "commit": "fa4eb6c"},
   "sources": [
     {
       "name": "红牛资源",
