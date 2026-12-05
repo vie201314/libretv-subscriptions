@@ -1,7 +1,7 @@
 {
   "name": "Kavi 整理 · 影视+直播",
-  "version": "1.1.0",
-  "snapshotDate": "2026-12-04",
+  "version": "1.2.0",
+  "snapshotDate": "2026-12-05",
   "derivedFrom": {
     "repo": "rss1126/libretv-sources",
     "commit": "fa4eb6c",
@@ -131,8 +131,8 @@
       "curated": true
     },
     {
-      "name": "量子资源",
-      "url": "http://cj.lziapi.com/api.php/provide/vod",
+      "name": "新浪资源",
+      "url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "curated": true
     },
     {
