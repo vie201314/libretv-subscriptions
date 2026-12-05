@@ -1,6 +1,6 @@
 {
   "name": "Kavi 整理 · 成人专区",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "snapshotDate": "2026-12-05",
   "sources": [
     {
@@ -48,6 +48,18 @@
       "url": "https://apidanaizi.com/api.php/provide/vod",
       "isAdult": true,
       "curated": true
+    },
+    {
+      "name": "森林资源",
+      "url": "https://slapibf.com/api.php/provide/vod/",
+      "curated": true,
+      "isAdult": true
+    },
+    {
+      "name": "鲨鱼资源",
+      "url": "https://shayuapi.com/api.php/provide/vod",
+      "curated": true,
+      "isAdult": true
     }
   ],
   "liveSources": []
