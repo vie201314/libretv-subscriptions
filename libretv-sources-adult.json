@@ -1,6 +1,6 @@
 {
   "name": "Kavi 整理 · 成人专区",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "snapshotDate": "2026-12-05",
   "sources": [
     {
@@ -60,6 +60,42 @@
       "url": "https://shayuapi.com/api.php/provide/vod",
       "curated": true,
       "isAdult": true
+    },
+    {
+      "name": "玉兔资源",
+      "url": "https://apiyutu.com/api.php/provide/vod",
+      "isAdult": true,
+      "curated": true
+    },
+    {
+      "name": "豆豆资源",
+      "url": "https://api.douapi.cc/api.php/provide/vod",
+      "isAdult": true,
+      "curated": true
+    },
+    {
+      "name": "滴滴资源",
+      "url": "https://api.ddapi.cc/api.php/provide/vod",
+      "isAdult": true,
+      "curated": true
+    },
+    {
+      "name": "CK-资源",
+      "url": "https://ckzy.me/api.php/provide/vod",
+      "isAdult": true,
+      "curated": true
+    },
+    {
+      "name": "-黄AVZY",
+      "url": "https://www.pgxdy.com/api/json.php",
+      "isAdult": true,
+      "curated": true
+    },
+    {
+      "name": "白嫖资源",
+      "url": "https://www.kxgav.com/api/json.php",
+      "isAdult": true,
+      "curated": true
     }
   ],
   "liveSources": []
