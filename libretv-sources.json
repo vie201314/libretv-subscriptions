@@ -1,6 +1,6 @@
 {
   "name": "Kavi 整理 · 影视+直播",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "snapshotDate": "2026-12-05",
   "derivedFrom": {
     "repo": "rss1126/libretv-sources",
@@ -168,6 +168,11 @@
     {
       "name": "ikun",
       "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "curated": true
+    },
+    {
+      "name": "百度资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
       "curated": true
     }
   ],
