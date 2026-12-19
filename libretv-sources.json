@@ -29,14 +29,6 @@
       "url": "https://api.wujinapi.com/api.php/provide/vod"
     },
     {
-      "name": "最大资源",
-      "url": "http://api.zuidapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "最大资源(镜像)",
-      "url": "http://zuidazy.me/api.php/provide/vod"
-    },
-    {
       "name": "豪华资源",
       "url": "https://hhzyapi.com/api.php/provide/vod"
     },
@@ -55,10 +47,6 @@
     {
       "name": "金鹰资源(hls)",
       "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8"
-    },
-    {
-      "name": "猫眼资源",
-      "url": "https://api.maoyanapi.top/api.php/provide/vod"
     },
     {
       "name": "非凡资源",
